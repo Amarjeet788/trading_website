@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Data</title>
+</head>
+<body>
+   <h1> Historical Data table</h1> 
+   <table>
+    <tr>
+        <th>symbol</th>
+        <th>timeframe</th>
+        <th>timestamp</th>
+        <th>open</th>
+        <th>close</th>
+        <th>high</th>
+        <th>low</th>
+        <th>volume</th>
+    </tr>
+    {% for record in data %}
+    <tr>
+        <td>{{ record.symbol }}</td>
+        <td>{{ record.timeframe }}</td>
+        <td>{{ record.timestamp }}</td>
+        <td>{{ record.c_open }}</td>
+        <td>{{ record.c_close }}</td>
+        <td>{{ record.c_high }}</td>
+        <td>{{ record.c_low }}</td>
+        <td>{{ record.c_volume }}</td>
+    </tr>
+    {% endfor %}
+   </table>
+</body>
+</html>
