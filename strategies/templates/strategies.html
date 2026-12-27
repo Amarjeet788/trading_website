@@ -1,5 +1,18 @@
 {% extends "base.html" %}
 {% block title %} Strategies {% endblock %}
 {% block content %}
-   
+
+{% for strategy in data %}
+<div class="seperator">
+   <div class="strategy-card">
+      <h3 class="strategy-name">{{ strategy.name }}</h3>
+      <p>{{ strategy.description }}</p>
+      <form action="strategies/report">
+         <input type="text" value="{{strategy.name}}" hidden>
+         <input type="submit" value="View Stats" class="submit">
+      </form>
+   </div>
+</div>
+{% endfor %}
+
 {% endblock %}

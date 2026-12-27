@@ -1,7 +1,7 @@
 from django.shortcuts import render
-from historical_data.models import HistoricalData
+from .models import Strategies
 
 # Create your views here.
 def strategies(request):
-    data = HistoricalData.objects.all()
+    data = Strategies.objects.all()
     return render(request, 'strategies.html', {'data':data})
