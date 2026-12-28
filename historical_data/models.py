@@ -14,3 +14,11 @@ class HistoricalData(models.Model):
 
     def __str__(self):
         return self.symbol + self.timeframe
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=['symbol', 'timeframe', 'timestamp'], 
+                name='unique_data_item',
+            ),
+        ]
