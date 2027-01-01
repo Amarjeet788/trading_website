@@ -1,7 +1,18 @@
-{% for record in report %}
-    <h4>
-        {% for data in record %}
-            {{data}}
-        {% endfor %}
-    </h4>
-{% endfor %}
+{% extends "base.html" %}
+
+{% block title %} Strategy Report {% endblock %}
+
+{% block content %}
+    {% for record in performance_report %}
+        <h4>
+            {{record}}
+        </h4>
+    {% endfor %}
+    {% for record in report %}
+        <h4>
+            {% for data in record %}
+                {{data}}
+            {% endfor %}
+        </h4>
+    {% endfor %}
+{% endblock %}
