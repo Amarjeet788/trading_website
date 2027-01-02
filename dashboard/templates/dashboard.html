@@ -20,6 +20,13 @@ a{
 }
 </style>
 <body>
+    {% if user.is_authenticated %}
+        <h1>Hello, {{ user.username }}</h1>
+        <a href="logout">Logout</a>
+    {% else %}
+    <a href="register">Sign Up</a>
+    <a href="login">Login</a>
+    {% endif %}
     <div class="block">
     <a href="/historical_data/data">Show historical Data</a>
     </div>

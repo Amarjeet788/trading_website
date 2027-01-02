@@ -1,0 +1,12 @@
+<h1>login form</h1>
+{% for message in messages %}
+<h1>{{message}}</h1>
+{% endfor %}
+<form action="login" method="post">
+    {% csrf_token %}
+    <label for="username">Username:</label>
+    <input type="text" name="username"><br>
+    <label for="username">password:</label>
+    <input type="text" name="password">
+    <input type="submit">
+</form>

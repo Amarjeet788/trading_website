@@ -1,0 +1,16 @@
+Sign up Below
+{% for message in messages %}
+{{message}}
+{% endfor %}
+<form action="register" method="post">
+    {% csrf_token %}
+    <p>username:</p>
+    <input type="text" name="username">
+    <p>email:</p>
+    <input type="email" name="email">
+    <p>password:</p>
+    <input type="password" name="password">
+    <p>confirm password:</p>
+    <input type="password" name="password2"><br>
+    <input type="submit">
+</form>
