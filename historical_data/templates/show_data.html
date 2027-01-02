@@ -1,11 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Show Data</title>
-</head>
-<body>
+{% extends 'historical_data_base.html' %}
+{% block title %} Show Data {% endblock %}
+{% block content %}
    <h1> Historical Data table</h1> 
    <table>
     <tr>
@@ -31,5 +26,4 @@
     </tr>
     {% endfor %}
    </table>
-</body>
-</html>
+{% endblock %}
